@@ -1,0 +1,867 @@
+{
+	"approved" : true,
+	"contentrating" : "Everyone",
+	"description" : "Wallpaper Engine wallpaper inspired by the Zenless Zone Zero login screen. It includes a functional calendar and clock, along with a working TV. The TV also features weather report and media integration. You can also customize the images and videos that play on the TV to your heart's content.\n[hr][/hr]\n[b]Important Note![/b] All settings take approximately 5 seconds to apply. If you modify a setting while it is being applied, the timer will reset. Please avoid repeatedly changing the setting and assuming it's broken.\n[hr][/hr]\n[h3]Basic Controls[/h3]\n[list]\n    [*]On/Off button: Switch On/Off the TV\n    [*]Upper Knob: Switch between \"Inputs\"\n    [*]Lower Knob: Switch between \"Channels\"\n\t[*]Play/Pause Button: Control video playback\n\t[*]Choose which \"Input\" to display by toggling them on or off in the settings page\n[/list]\n\n[h3]Music[/h3]\n[list]\n    [*]The TV can display the music you're listening to or watching on platforms like YouTube and Spotify through Windows Media Integration. This feature is available only on Windows 10 or higher.\n    [*]If nothing is showing, your media integration feature might be turned off. To enable this feature inside the Wallpaper Engine, go to Wallpaper Engine Settings and navigate to General -> Windows -> Media Integration Support.\n    [*]You can block any programs from displaying on the TV by using the Media blocklist in the settings page if you don't want certain content to appear.\n\t[*]To prevent the TV from showing media information from any specific program, use the Media blocklist in the settings page.\n[/list]\n\n[h3]Weather[/h3]\n[list]\n\t[*]The TV can display current weather conditions and provide weather forecasts using the OpenWeather API.\n\t[*]To access weather information, you need an OpenWeather API key. Follow these steps to obtain one:\n\t\t[olist]\n\t\t\t[*]Visit https://home.openweathermap.org/users/sign_up and create an account.\n\t\t\t[*]Go to the API Key page, where a default key should be assigned to your account.\n\t\t\t[*]Open Wallpaper Engine and navigate to the settings page for this wallpaper.\n\t\t\t[*]Paste the API Key into the API Key input box.\n\t\t[/olist]\n[/list]\nNote: The API Key may take up to 1 hour to activate.\nNote2: You can switch to the second sub-channel for a weather map view!!!\n\n[h3]Video[/h3]\n[list]\n\t[*]Play videos on the TV using a URL link or by selecting a folder containing the videos.\n\t[*]Only [b].webm[/b], [b].ogg[/b] and [b].ovg[/b] video formats are supported.\n\t[*]To include multiple Videos via URL, separate each URLs with a comma(,). For example: https://example.com/video1.webm,https://example.com/video2.webm\n[/list]\n\n[h3]Image[/h3]\n[list]\n\t[*]Display images on the TV using a URL link or by selecting a folder containing the images.\n\t[*]Only 10 images will be randomly chosen and displayed if there are more then 10 images in selected folders.\n\t[*]Only [b].jpeg[/b], [b].jpg[/b], [b].png[/b], [b].pnga[/b], [b].bmp[/b], [b].gif[/b], [b].svg[/b] and [b].webp[/b] formats are supported.\n\t[*]To include multiple Images via URL, separate each URLs with a comma(,). For example: https://example.com/image.png,https://example.com/gif.gif\n[/list]\nNote: If the folder contains more than 10 images, only 10 images will be randomly chosen.\n\n[h3]YouTube[/h3]\n[list]\n\t[*]Supports YouTube playback and live streams via video IDs. Playlist are also supported. You can obtain video ID by visiting the video you want the TV to play and copying the random letters after '?v=' from the URL. If you want to play a playlist, copy the random letters after '&list=' from the URL and ensure the playlist is set to unlisted or public.\n\t[*]To include multiple videos, separate each ID with a comma(,). For example: wEZFS5aert8,BaMbpTXSm0M,iOW8XhUce38\n\t[*]If the video does not display, it means the content creator or organization has restricted the video to be played only on YouTube and does not allow it to be played in an embedded frame.\n[/list]\n\n[h3]GIF[/h3]\n[list]\n\t[*]A detacated channel to display GIFs on the TV using a URL link. You can also use the Image channel to display GIFs.\n\t[*]Only [b].jpeg[/b], [b].jpg[/b], [b].png[/b], [b].pnga[/b], [b].bmp[/b], [b].gif[/b], [b].svg[/b] and [b].webp[/b] formats are supported.\n\t[*]To include multiple GIFs via URL, separate each URLs with a comma(,). For example: https://example.com/gif1.gif,https://example.com/gif2.gif\n[/list]",
+	"file" : "index.html",
+	"general" : 
+	{
+		"localization" : 
+		{
+			"en-us" : 
+			{
+				"ui_auto_resize" : "Auto",
+				"ui_circularPulse" : "Circular Pulse",
+				"ui_circularWave" : "Circular Wave",
+				"ui_clock_color" : "Clock Color",
+				"ui_clock_font" : "Clock Font",
+				"ui_clock_format" : "Clock Format",
+				"ui_clouds" : "Clouds",
+				"ui_contain" : "Contain",
+				"ui_cover" : "Cover",
+				"ui_default_input" : "Default Channel",
+				"ui_divider" : "<font color=\"gray\">───────────────────────────</font>",
+				"ui_dotWave" : "Dot Wave",
+				"ui_gooey" : "Gooey",
+				"ui_gooeyWave" : "Gooey Wave (Default)",
+				"ui_group_av" : "AV",
+				"ui_group_clock" : "Clock",
+				"ui_group_cnotent_fitting" : "Content Fitting",
+				"ui_group_game" : "Game",
+				"ui_group_gif" : "GIF",
+				"ui_group_image" : "Image",
+				"ui_group_music" : "Music",
+				"ui_group_notes" : "Notes",
+				"ui_group_resize" : "Resize",
+				"ui_group_video" : "Video",
+				"ui_group_volume" : "Volume",
+				"ui_group_weather" : "Weather",
+				"ui_group_yt" : "YouTube",
+				"ui_imperial" : "Imperial",
+				"ui_important_note" : "<h4><strong>/// Important</strong></h4><font color=\"gray\"><small>All settings take approximately 5 seconds to apply. If you modify a setting while it is being applied, the timer will reset. Please avoid repeatedly changing the setting and assuming it's broken.</small></font>",
+				"ui_intro_volume" : "Intro Volume",
+				"ui_inverseSmoothWave" : "Inverse Smooth Wave",
+				"ui_inverseWave" : "Inverse Wave",
+				"ui_kelvin" : "Kelvin",
+				"ui_lissajousCurve" : "Lissajous Curve",
+				"ui_local" : "Local",
+				"ui_master_volume" : "Master Volume",
+				"ui_metric" : "Metric",
+				"ui_mirrorBar" : "Mirror Bar",
+				"ui_music_visualizer_style" : "Visualizer Style",
+				"ui_note4content_fitting" : "<font color=\"gray\"><small>Note: Choose how the contents is fitted inside theTV.</small></font>",
+				"ui_note4gif" : "<font color=\"gray\"><small>Note: To include multiple GIFs, separate each urls with a comma.</small></font>",
+				"ui_note4image" : "<font color=\"gray\"><small>Note: Only 10 images will be randomly chosen and displayed if there are more then 10 images in selected folder. To include multiple images,separate each urls with a comma.</small></font>",
+				"ui_note4video" : "<font color=\"gray\"><small>Note: Only WebM and Ogg file formats are supported. To include multiple videos, separate each urls with a comma.</small></font>",
+				"ui_note4weather" : "<font color=\"gray\"><small>Note: You need a OpenWeather API key to use the feature. Visit https://home.openweathermap.org/users/sign_upand sign up to get your API key.You can find your latitude and longitude by visitingGoogle Map and copying parts of the url. You can also switch to the second sub-channel for a weather map view!</small></font>",
+				"ui_note4yt" : "<font color=\"gray\"><small>Note: Input only the video IDs (the random letters after '?v='). To include multiple videos, separate each ID with a comma.</small></font>",
+				"ui_object_fit" : "Fitting Mode",
+				"ui_precipitation" : "Precipitation",
+				"ui_pressure" : "Pressure",
+				"ui_radialBars" : "Radial Bars",
+				"ui_radialBars2" : "Radial Bars2",
+				"ui_resize" : "Value",
+				"ui_roundBar" : "Round Bar",
+				"ui_start_up" : "Startup Configuration",
+				"ui_temp" : "Temperture",
+				"ui_tips" : "<h4><strong>/// Basic Control</strong></h4><small><font color=\"gray\"><li>The upper knob lets you switch between \"Inputs\", while the lower knob allows you to switch between \"Channels\".</li><li>You can choose which \"Input\" to show by toggling them on or off below.</li><li>The Play/Pause button let you control the video playback.</li></font></small>",
+				"ui_toggle" : "Enable",
+				"ui_url" : "Url",
+				"ui_waveform" : "Waveform",
+				"ui_weather_api" : "API Key",
+				"ui_weather_latitude" : "Latitude",
+				"ui_weather_longitude" : "Longitude",
+				"ui_weather_map_layer" : "Map Layer",
+				"ui_weather_map_zoom" : "Map Zoom",
+				"ui_weather_padded_digit" : "Padded Digit",
+				"ui_weatherunit" : "Unit",
+				"ui_wind" : "Wind"
+			},
+			"zh-chs" : 
+			{
+				"ui_auto_resize" : "自动",
+				"ui_circularPulse" : "Circular Pulse",
+				"ui_circularWave" : "Circular Wave",
+				"ui_clock_color" : "时钟字体颜色",
+				"ui_clock_font" : "时钟字体",
+				"ui_clock_format" : "时钟格式",
+				"ui_clouds" : "云层",
+				"ui_contain" : "包含",
+				"ui_cover" : "覆盖",
+				"ui_default_input" : "默认频道",
+				"ui_divider" : "<font color=\"gray\">───────────────────────────</font>",
+				"ui_dotWave" : "Dot Wave",
+				"ui_gooey" : "Gooey",
+				"ui_gooeyWave" : "Gooey Wave (预设)",
+				"ui_group_av" : "AV",
+				"ui_group_clock" : "Clock",
+				"ui_group_cnotent_fitting" : "Content Fitting",
+				"ui_group_game" : "Game",
+				"ui_group_gif" : "GIF",
+				"ui_group_image" : "Image",
+				"ui_group_music" : "Music",
+				"ui_group_notes" : "Notes",
+				"ui_group_resize" : "缩放",
+				"ui_group_video" : "Video",
+				"ui_group_volume" : "Volume",
+				"ui_group_weather" : "Weather",
+				"ui_group_yt" : "YouTube",
+				"ui_imperial" : "英制",
+				"ui_important_note" : "<h4><strong>/// 重要资讯</strong></h4><small><font color=\"gray\">所有设定大约需要5秒才会生效。如果你在设定生效前修改了其他设定，倒数会被重设。请避免反覆更改设定并误以为是壁纸坏掉了。</small></font>",
+				"ui_intro_volume" : "进场动画音量",
+				"ui_inverseSmoothWave" : "Inverse Smooth Wave",
+				"ui_inverseWave" : "Inverse Wave",
+				"ui_kelvin" : "克耳文",
+				"ui_lissajousCurve" : "Lissajous Curve",
+				"ui_local" : "本地",
+				"ui_master_volume" : "主音量",
+				"ui_metric" : "公制",
+				"ui_mirrorBar" : "Mirror Bar",
+				"ui_music_visualizer_style" : "视觉效果",
+				"ui_note4content_fitting" : "<font color=\"gray\"><small>提示: 选择内容如何适应电视萤幕。</small></font>",
+				"ui_note4gif" : "<font color=\"gray\"><small>提示: 如需包含多个GIF，请以逗号分隔每个网址。</small></font>",
+				"ui_note4image" : "<font color=\"gray\"><small>提示: 如果所选档案夹中有超过10张图片，将随机选取并显示其中10张。</small></font>",
+				"ui_note4video" : "<font color=\"gray\"><small>提示: 仅支援WebM和Ogg档案格式。要包含多个视频，请以逗号分隔每个网址。</small></font> ",
+				"ui_note4weather" : "<font color=\"gray\"><small>提示: 使用此功能需要OpenWeather的API金钥。请访问: https://home.openweathermap.org/users/sign_up 并注册以获取API金钥。可以通过访问百度地图并复制网址中的部分内容来找到纬度和经度。</small></font>",
+				"ui_note4yt" : "<font color=\"gray\"><small>提示: 仅输入视频ID(在'?v=' 之后的随机字母)。如需包含多个视频，请以逗号分隔每个ID。</small></font>",
+				"ui_object_fit" : "适应方式",
+				"ui_precipitation" : "降水量",
+				"ui_pressure" : "气压",
+				"ui_radialBars" : "Radial Bars",
+				"ui_radialBars2" : "Radial Bars2",
+				"ui_resize" : "倍率",
+				"ui_roundBar" : "Round Bar",
+				"ui_start_up" : "Startup Configuration",
+				"ui_temp" : "温度",
+				"ui_tips" : "<h4><strong>/// 基本控制</strong></h4><font color=\"gray\"><small><li>上方旋钮可以切换“输入原”(Inputs)，下方的旋钮则切换“频道”(Channels)。</li><li>可以透过在下方的选择框来选择要显示哪些“输入源”。</li><li>播放/暂停按钮控制视频播放。</li></small></font>",
+				"ui_toggle" : "启用",
+				"ui_url" : "网址",
+				"ui_waveform" : "Waveform",
+				"ui_weather_api" : "API金钥",
+				"ui_weather_latitude" : "纬度",
+				"ui_weather_longitude" : "精度",
+				"ui_weather_map_layer" : "地图图层",
+				"ui_weather_map_zoom" : "地图缩放",
+				"ui_weather_padded_digit" : "填充数字",
+				"ui_weatherunit" : "单位",
+				"ui_wind" : "风量"
+			},
+			"zh-cht" : 
+			{
+				"ui_auto_resize" : "自動",
+				"ui_circularPulse" : "Circular Pulse",
+				"ui_circularWave" : "Circular Wave",
+				"ui_clock_color" : "時鐘字形顏色",
+				"ui_clock_font" : "時鐘字形",
+				"ui_clock_format" : "時鐘格式",
+				"ui_clouds" : "雲層",
+				"ui_contain" : "包含",
+				"ui_cover" : "覆蓋",
+				"ui_default_input" : "起始頻道",
+				"ui_divider" : "<font color=\"gray\">───────────────────────────</font>",
+				"ui_dotWave" : "Dot Wave",
+				"ui_gooey" : "Gooey",
+				"ui_gooeyWave" : "Gooey Wave (預設)",
+				"ui_group_av" : "AV",
+				"ui_group_clock" : "Clock",
+				"ui_group_cnotent_fitting" : "Content Fitting",
+				"ui_group_game" : "Game",
+				"ui_group_gif" : "GIF",
+				"ui_group_image" : "Image",
+				"ui_group_music" : "Music",
+				"ui_group_notes" : "Notes",
+				"ui_group_resize" : "縮放",
+				"ui_group_video" : "Video",
+				"ui_group_volume" : "Volume",
+				"ui_group_weather" : "Weather",
+				"ui_group_yt" : "YouTube",
+				"ui_imperial" : "英制",
+				"ui_important_note" : "<h4><strong>/// 重要資訊</strong></h4><small><font color=\"gray\">所有設定大約需要5秒才會生效。如果你在設定生效前修改了其他設定，倒數會被重設。請避免反覆更改設定並誤以為是壁紙壞掉了。</small></font>",
+				"ui_intro_volume" : "進場動畫音量",
+				"ui_inverseSmoothWave" : "Inverse Smooth Wave",
+				"ui_inverseWave" : "Inverse Wave",
+				"ui_kelvin" : "克耳文",
+				"ui_lissajousCurve" : "Lissajous Curve",
+				"ui_local" : "本機",
+				"ui_master_volume" : "主音量",
+				"ui_metric" : "公制",
+				"ui_mirrorBar" : "Mirror Bar",
+				"ui_music_visualizer_style" : "視覺效果",
+				"ui_note4content_fitting" : "<font color=\"gray\"><small>提示: 選擇內容如何適應電視螢幕。</small></font>",
+				"ui_note4gif" : "<font color=\"gray\"><small>提示: 如需包含多個GIF，請以逗號分隔每個網址。</small></font>",
+				"ui_note4image" : "<font color=\"gray\"><small>提示: 如果所選檔案夾中有超過10張圖片，將隨機選取並顯示其中10張。</small></font>",
+				"ui_note4video" : "<font color=\"gray\"><small>提示: 僅支援WebM和Ogg檔案格式。要包含多個影片，請以逗號分隔每個網址。</small></font>",
+				"ui_note4weather" : "<font color=\"gray\"><small>提示: 使用此功能需要OpenWeather的API金鑰。請訪問: https://home.openweathermap.org/users/sign_up 並註冊以獲取API金鑰。可以通過訪問Google地圖並複製網址中的部分內容來找到緯度和經度。</small></font>",
+				"ui_note4yt" : "<font color=\"gray\"><small>提示: 僅輸入影片ID(在 '?v=' 之後的隨機字母)。如需包含多個影片，請以逗號分隔每個ID。</small></font>",
+				"ui_object_fit" : "適應方式",
+				"ui_precipitation" : "降水量",
+				"ui_pressure" : "氣壓",
+				"ui_radialBars" : "Radial Bars",
+				"ui_radialBars2" : "Radial Bars2",
+				"ui_resize" : "倍率",
+				"ui_roundBar" : "Round Bar",
+				"ui_start_up" : "Startup Configuration",
+				"ui_temp" : "溫度",
+				"ui_tips" : "<h4><strong>/// 基本控制</strong></h4><font color=\"gray\"><small><li>上方旋鈕可以切換“輸入原”(Inputs)，下方的旋鈕則切換“頻道”(Channels)。</li><li>可以透過在下方的選擇框來選擇要顯示哪些“輸入源”。</li><li>播放/暫停按鈕控制影片播放。</li></small></font>",
+				"ui_toggle" : "啟用",
+				"ui_url" : "網址",
+				"ui_waveform" : "Waveform",
+				"ui_weather_api" : "API金鑰",
+				"ui_weather_latitude" : "緯度",
+				"ui_weather_longitude" : "精度",
+				"ui_weather_map_layer" : "地圖圖層",
+				"ui_weather_map_zoom" : "地圖縮放",
+				"ui_weather_padded_digit" : "填充數字",
+				"ui_weatherunit" : "單位",
+				"ui_wind" : "風量"
+			}
+		},
+		"properties" : 
+		{
+			"auto_resize" : 
+			{
+				"index" : 6,
+				"order" : 106,
+				"text" : "ui_auto_resize",
+				"type" : "bool",
+				"value" : true
+			},
+			"clock_color" : 
+			{
+				"index" : 19,
+				"order" : 119,
+				"text" : "ui_clock_color",
+				"type" : "color",
+				"value" : "0.8941176470588236 0.8862745098039215 0.49411764705882355"
+			},
+			"clock_font" : 
+			{
+				"index" : 18,
+				"options" : 
+				[
+					{
+						"label" : "Dot Matrix",
+						"value" : "dot"
+					},
+					{
+						"label" : "Alarm",
+						"value" : "alarm"
+					},
+					{
+						"label" : "Technology",
+						"value" : "technology"
+					},
+					{
+						"label" : "open24",
+						"value" : "open24"
+					},
+					{
+						"label" : "ARCADE",
+						"value" : "arcade"
+					},
+					{
+						"label" : "digital-7",
+						"value" : "digital-7"
+					},
+					{
+						"label" : "LLPIXEL3",
+						"value" : "pixel"
+					}
+				],
+				"order" : 118,
+				"text" : "ui_clock_font",
+				"type" : "combo",
+				"value" : "dot"
+			},
+			"clock_format" : 
+			{
+				"index" : 17,
+				"options" : 
+				[
+					{
+						"label" : "24",
+						"value" : "24"
+					},
+					{
+						"label" : "12",
+						"value" : "12"
+					}
+				],
+				"order" : 117,
+				"text" : "ui_clock_format",
+				"type" : "combo",
+				"value" : "24"
+			},
+			"default_input" : 
+			{
+				"index" : 9,
+				"options" : 
+				[
+					{
+						"label" : "ui_group_av",
+						"value" : "av"
+					},
+					{
+						"label" : "ui_group_music",
+						"value" : "music"
+					},
+					{
+						"label" : "ui_group_weather",
+						"value" : "weather"
+					},
+					{
+						"label" : "ui_group_video",
+						"value" : "video"
+					},
+					{
+						"label" : "ui_group_image",
+						"value" : "image"
+					},
+					{
+						"label" : "ui_group_yt",
+						"value" : "youtube"
+					},
+					{
+						"label" : "ui_group_gif",
+						"value" : "gif"
+					},
+					{
+						"label" : "ui_group_game",
+						"value" : "game"
+					}
+				],
+				"order" : 109,
+				"text" : "ui_default_input",
+				"type" : "combo",
+				"value" : "av"
+			},
+			"divider" : 
+			{
+				"index" : 3,
+				"order" : 103,
+				"text" : "ui_divider"
+			},
+			"game_channel" : 
+			{
+				"index" : 52,
+				"order" : 152,
+				"text" : "ui_toggle",
+				"type" : "bool",
+				"value" : true
+			},
+			"gif_channel" : 
+			{
+				"index" : 47,
+				"order" : 147,
+				"text" : "ui_toggle",
+				"type" : "bool",
+				"value" : true
+			},
+			"gif_dir" : 
+			{
+				"condition" : "gif_channel.value == true",
+				"index" : 49,
+				"mode" : "ondemand",
+				"order" : 149,
+				"text" : "ui_local",
+				"type" : "directory",
+				"value" : ""
+			},
+			"gif_url" : 
+			{
+				"condition" : "gif_channel.value == true",
+				"index" : 50,
+				"order" : 150,
+				"text" : "ui_url",
+				"type" : "textinput",
+				"value" : "https://fastcdn.hoyoverse.com/mi18n/nap_global/m03111446031031/upload/fbced05af4f87a50f17c1a42e26adaa8_6939632208878191557.gif"
+			},
+			"group_clock" : 
+			{
+				"index" : 16,
+				"order" : 116,
+				"text" : "ui_group_clock",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_cnotent_fitting" : 
+			{
+				"index" : 13,
+				"order" : 113,
+				"text" : "ui_group_cnotent_fitting",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_game" : 
+			{
+				"index" : 51,
+				"order" : 151,
+				"text" : "ui_group_game",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_gif" : 
+			{
+				"index" : 46,
+				"order" : 146,
+				"text" : "ui_group_gif",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_image" : 
+			{
+				"index" : 37,
+				"order" : 137,
+				"text" : "ui_group_image",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_music" : 
+			{
+				"index" : 20,
+				"order" : 120,
+				"text" : "ui_group_music",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_notes" : 
+			{
+				"index" : 1,
+				"order" : 101,
+				"text" : "ui_group_notes",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_resize" : 
+			{
+				"index" : 5,
+				"order" : 105,
+				"text" : "ui_group_resize",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_video" : 
+			{
+				"index" : 32,
+				"order" : 132,
+				"text" : "ui_group_video",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_volume" : 
+			{
+				"index" : 10,
+				"order" : 110,
+				"text" : "ui_group_volume",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_weather" : 
+			{
+				"index" : 22,
+				"order" : 122,
+				"text" : "ui_group_weather",
+				"type" : "group",
+				"value" : ""
+			},
+			"group_yt" : 
+			{
+				"index" : 42,
+				"order" : 142,
+				"text" : "ui_group_yt",
+				"type" : "group",
+				"value" : ""
+			},
+			"image_channel" : 
+			{
+				"index" : 38,
+				"order" : 138,
+				"text" : "ui_toggle",
+				"type" : "bool",
+				"value" : true
+			},
+			"image_dir" : 
+			{
+				"condition" : "image_channel.value == true",
+				"index" : 40,
+				"mode" : "ondemand",
+				"order" : 140,
+				"text" : "ui_local",
+				"type" : "directory",
+				"value" : ""
+			},
+			"image_url" : 
+			{
+				"condition" : "image_channel.value == true",
+				"index" : 41,
+				"order" : 141,
+				"text" : "ui_url",
+				"type" : "textinput",
+				"value" : "https://fastcdn.hoyoverse.com/content-v2/nap/102370/0a3fab8aa62d35d4cb0013bcb90253d6_390791847830884978.png"
+			},
+			"important_note" : 
+			{
+				"index" : 2,
+				"order" : 102,
+				"text" : "ui_important_note"
+			},
+			"intro_volume" : 
+			{
+				"fraction" : true,
+				"index" : 12,
+				"max" : 1,
+				"min" : 0,
+				"order" : 112,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "ui_intro_volume",
+				"type" : "slider",
+				"value" : 0.5
+			},
+			"master_volume" : 
+			{
+				"fraction" : true,
+				"index" : 11,
+				"max" : 1,
+				"min" : 0,
+				"order" : 111,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "ui_master_volume",
+				"type" : "slider",
+				"value" : 0.5
+			},
+			"music_visualizer_style" : 
+			{
+				"index" : 21,
+				"options" : 
+				[
+					{
+						"label" : "ui_gooeyWave",
+						"value" : "gooeyWave"
+					},
+					{
+						"label" : "ui_radialBars",
+						"value" : "radialBars"
+					},
+					{
+						"label" : "ui_radialBars2",
+						"value" : "radialBars2"
+					},
+					{
+						"label" : "ui_lissajousCurve",
+						"value" : "lissajousCurve"
+					},
+					{
+						"label" : "ui_circularWave",
+						"value" : "circularWave"
+					},
+					{
+						"label" : "ui_mirrorBar",
+						"value" : "mirrorBar"
+					},
+					{
+						"label" : "ui_gooey",
+						"value" : "gooey"
+					},
+					{
+						"label" : "ui_circularPulse",
+						"value" : "circularPulse"
+					},
+					{
+						"label" : "ui_roundBar",
+						"value" : "roundBar"
+					},
+					{
+						"label" : "ui_waveform",
+						"value" : "waveform"
+					},
+					{
+						"label" : "ui_inverseWave",
+						"value" : "inverseWave"
+					},
+					{
+						"label" : "ui_inverseSmoothWave",
+						"value" : "inverseSmoothWave"
+					},
+					{
+						"label" : "ui_dotWave",
+						"value" : "dotWave"
+					}
+				],
+				"order" : 121,
+				"text" : "ui_music_visualizer_style",
+				"type" : "combo",
+				"value" : "gooeyWave"
+			},
+			"note4content_fitting" : 
+			{
+				"index" : 14,
+				"order" : 114,
+				"text" : "ui_note4content_fitting"
+			},
+			"note4gif" : 
+			{
+				"condition" : "gif_channel.value == true",
+				"index" : 48,
+				"order" : 148,
+				"text" : "ui_note4gif"
+			},
+			"note4image" : 
+			{
+				"condition" : "image_channel.value == true",
+				"index" : 39,
+				"order" : 139,
+				"text" : "ui_note4image"
+			},
+			"note4video" : 
+			{
+				"condition" : "video_channel.value == true",
+				"index" : 34,
+				"order" : 134,
+				"text" : "ui_note4video"
+			},
+			"note4weather" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 24,
+				"order" : 124,
+				"text" : "ui_note4weather"
+			},
+			"note4yt" : 
+			{
+				"condition" : "youtube_channel.value == true",
+				"index" : 44,
+				"order" : 144,
+				"text" : "ui_note4yt"
+			},
+			"object_fit" : 
+			{
+				"condition" : "",
+				"index" : 15,
+				"options" : 
+				[
+					{
+						"label" : "ui_cover",
+						"value" : "cover"
+					},
+					{
+						"label" : "ui_contain",
+						"value" : "contain"
+					}
+				],
+				"order" : 115,
+				"text" : "ui_object_fit",
+				"type" : "combo",
+				"value" : "cover"
+			},
+			"resize" : 
+			{
+				"condition" : "auto_resize.value == false",
+				"fraction" : true,
+				"index" : 7,
+				"max" : 3,
+				"min" : 0.25,
+				"order" : 107,
+				"precision" : 3,
+				"step" : 0.01,
+				"text" : "ui_resize",
+				"type" : "slider",
+				"value" : 1
+			},
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0 0 0"
+			},
+			"start_up" : 
+			{
+				"index" : 8,
+				"order" : 108,
+				"text" : "ui_start_up",
+				"type" : "group",
+				"value" : ""
+			},
+			"tips" : 
+			{
+				"index" : 4,
+				"order" : 104,
+				"text" : "ui_tips"
+			},
+			"version_num" : 
+			{
+				"index" : 0,
+				"order" : 100,
+				"text" : "<h6><font color=\"gray\">Ver. 1.1.6</font></h6>"
+			},
+			"video_channel" : 
+			{
+				"index" : 33,
+				"order" : 133,
+				"text" : "ui_toggle",
+				"type" : "bool",
+				"value" : true
+			},
+			"video_dir" : 
+			{
+				"condition" : "video_channel.value == true",
+				"fileType" : "video",
+				"index" : 35,
+				"mode" : "fetchall",
+				"order" : 135,
+				"text" : "ui_local",
+				"type" : "directory",
+				"value" : ""
+			},
+			"video_url" : 
+			{
+				"condition" : "video_channel.value == true",
+				"index" : 36,
+				"order" : 136,
+				"text" : "ui_url",
+				"type" : "textinput",
+				"value" : "https://dl6.webmfiles.org/big-buck-bunny_trailer.webm"
+			},
+			"weather_api" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 25,
+				"order" : 125,
+				"text" : "ui_weather_api",
+				"type" : "textinput",
+				"value" : "input api key"
+			},
+			"weather_channel" : 
+			{
+				"index" : 23,
+				"order" : 123,
+				"text" : "ui_toggle",
+				"type" : "bool",
+				"value" : true
+			},
+			"weather_latitude" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 27,
+				"order" : 127,
+				"text" : "ui_weather_latitude",
+				"type" : "textinput",
+				"value" : "51.4768563"
+			},
+			"weather_longitude" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 28,
+				"order" : 128,
+				"text" : "ui_weather_longitude",
+				"type" : "textinput",
+				"value" : "-0.0030751"
+			},
+			"weather_map_layer" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 29,
+				"options" : 
+				[
+					{
+						"label" : "ui_clouds",
+						"value" : "clouds_new"
+					},
+					{
+						"label" : "ui_precipitation",
+						"value" : "precipitation_new"
+					},
+					{
+						"label" : "ui_pressure",
+						"value" : "pressure_new"
+					},
+					{
+						"label" : "ui_wind",
+						"value" : "wind_new"
+					},
+					{
+						"label" : "ui_temp",
+						"value" : "temp_new"
+					}
+				],
+				"order" : 129,
+				"text" : "ui_weather_map_layer",
+				"type" : "combo",
+				"value" : "clouds_new"
+			},
+			"weather_map_zoom" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"fraction" : false,
+				"index" : 30,
+				"max" : 18,
+				"min" : 0,
+				"order" : 130,
+				"text" : "ui_weather_map_zoom",
+				"type" : "slider",
+				"value" : 7
+			},
+			"weather_padded_digit" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 31,
+				"order" : 131,
+				"text" : "ui_weather_padded_digit",
+				"type" : "bool",
+				"value" : true
+			},
+			"weatherunit" : 
+			{
+				"condition" : "weather_channel.value == true",
+				"index" : 26,
+				"options" : 
+				[
+					{
+						"label" : "ui_metric",
+						"value" : "metric"
+					},
+					{
+						"label" : "ui_kelvin",
+						"value" : "kelvin"
+					},
+					{
+						"label" : "ui_imperial",
+						"value" : "imperial"
+					}
+				],
+				"order" : 126,
+				"text" : "ui_weatherunit",
+				"type" : "combo",
+				"value" : "metric"
+			},
+			"youtube_channel" : 
+			{
+				"index" : 43,
+				"order" : 143,
+				"text" : "ui_toggle",
+				"type" : "bool",
+				"value" : true
+			},
+			"youtube_url" : 
+			{
+				"condition" : "youtube_channel.value == true",
+				"index" : 45,
+				"order" : 145,
+				"text" : "ui_url",
+				"type" : "textinput",
+				"value" : "wEZFS5aert8,BaMbpTXSm0M,iOW8XhUce38"
+			}
+		}
+	},
+	"preview" : "preview.gif",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Anime" ],
+	"title" : "Zenless Zone Zero TV (Interactive, Customizable, Media Integration, Weather)",
+	"type" : "Web",
+	"version" : 15,
+	"visibility" : "public",
+	"workshopid" : "3333357727",
+	"workshopurl" : "steam://url/CommunityFilePage/3333357727"
+}
